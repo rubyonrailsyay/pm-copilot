@@ -1,0 +1,5 @@
+Feature,Reach,Impact,Confidence,Effort
+Usage dashboard,500,3,0.8,10
+SSO,300,2,0.7,8
+Mobile fix latency,800,4,0.9,6
+Integration XYZ,200,3,0.6,12
